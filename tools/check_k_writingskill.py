@@ -1,10 +1,10 @@
 """
-kaiwriting 硬规则自查脚本，学术中文加固版。
+k_writingskill 硬规则自查脚本，学术中文加固版。
 
 用法：
-    python check_kaiwriting.py <文件路径>
-    python check_kaiwriting.py <文件路径> --fix
-    python check_kaiwriting.py <文件路径> --all
+    python check_k_writingskill.py <文件路径>
+    python check_k_writingskill.py <文件路径> --fix
+    python check_k_writingskill.py <文件路径> --all
 
 违规分两级。确定违例是中文字符与 ASCII 标点直接相邻这类无歧义的情形，退出码只看它。
 疑似违例列在下方供人工判断，默认只显示前若干条，--all 显示全部。
@@ -264,7 +264,7 @@ def main():
     flags = {a for a in sys.argv[1:] if a.startswith('--')}
 
     if not args:
-        print('用法: python check_kaiwriting.py <文件路径> [--fix] [--all]')
+        print('用法: python check_k_writingskill.py <文件路径> [--fix] [--all]')
         sys.exit(2)
 
     path = Path(args[0])

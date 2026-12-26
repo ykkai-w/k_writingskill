@@ -7,11 +7,11 @@
 先从模型回复中提取正式正文。不要把过程说明、代码围栏、书目目录和原样引用混进正文检查。
 
 ```sh
-python3 tools/check_kaiwriting.py manuscript.txt
+python3 tools/check_k_writingskill.py manuscript.txt
 python3 tools/number_paragraphs.py manuscript.txt --out manuscript.numbered.txt
 ```
 
-`check_kaiwriting.py` 的 `--fix` 会改写输入文件，仅在已有副本并检查修改范围后使用。编号工具产生供段落对照使用的 `[Pxxx]` 标签，不要求把这些标签留在发表正文中。
+`check_k_writingskill.py` 的 `--fix` 会改写输入文件，仅在已有副本并检查修改范围后使用。编号工具产生供段落对照使用的 `[Pxxx]` 标签，不要求把这些标签留在发表正文中。
 
 ## 核对修改记录
 

@@ -1,12 +1,12 @@
-# kai-writing
+# k_writingskill
 
 面向量化金融、统计与机器学习等领域的中英文学术写作。
 
 Academic writing in Chinese and English for quantitative finance, statistics, machine learning, and related fields.
 
-kai-writing 是供 Codex、Claude Code 等 AI 大模型使用的中英文学术写作 skill。它通过顶刊论文的正文复现与逐段对照开展训练，形成可直接加载的写作规则与对照示例，用于整理研究材料、撰写论文段落和润色初稿。重点处理论证顺序、措辞和段落组织，事实、数值和引用以实际提供的研究材料为准。中英文共用一个文件，可以直接查看[使用方法](#使用方法)、[中英文改稿对照示例](#中英文改稿对照)和[参考文献](#参考文献)。
+k_writingskill 是供 Codex、Claude Code 等 AI 大模型使用的中英文学术写作 skill。它通过顶刊论文的正文复现与逐段对照开展训练，形成可直接加载的写作规则与对照示例，用于整理研究材料、撰写论文段落和润色初稿。重点处理论证顺序、措辞和段落组织，事实、数值和引用以实际提供的研究材料为准。中英文共用一个文件，可以直接查看[使用方法](#使用方法)、[中英文改稿对照示例](#中英文改稿对照)和[参考文献](#参考文献)。
 
-kai-writing is an academic writing skill for models used through Codex, Claude Code, and similar tools. It supports Chinese and English. Its training process reproduces prose from leading journal papers and compares it with the originals paragraph by paragraph, producing writing rules and paired examples that can be loaded directly. Use it to organize research materials, draft paper sections, and revise drafts. It focuses on the order of an argument, wording, and paragraph structure; facts, numbers, and citations must come from the research materials actually supplied. Both writing languages are covered in one file. See [How to use](#how-to-use), [Chinese and English revision examples](#chinese-and-english-revision-examples), and [References](#references).
+k_writingskill is an academic writing skill for models used through Codex, Claude Code, and similar tools. It supports Chinese and English. Its training process reproduces prose from leading journal papers and compares it with the originals paragraph by paragraph, producing writing rules and paired examples that can be loaded directly. Use it to organize research materials, draft paper sections, and revise drafts. It focuses on the order of an argument, wording, and paragraph structure; facts, numbers, and citations must come from the research materials actually supplied. Both writing languages are covered in one file. See [How to use](#how-to-use), [Chinese and English revision examples](#chinese-and-english-revision-examples), and [References](#references).
 
 For the full instructions in English, read [SKILL.en.md](SKILL.en.md). It covers the same Chinese and English writing modes as [SKILL.md](SKILL.md).
 
@@ -94,9 +94,9 @@ This feedback approach was also inspired by two studies the author has read. In 
 
 **② Supply the material.** Attach a draft, research notes, or results tables, and specify the target language, section, and length. Separate research findings, background for understanding, and editing instructions. Identify comparisons, citations, explanations, and special formatting that must be retained.
 
-**③ 指定改稿要求。** 可随稿这样说明。“先完整读取 kai-writing/SKILL.md，按中文结果模式润色下面的正文。保留事实、数值、引用和原稿的论证展开程度，不缩写。把围绕同一问题的短段合并，删去不必要的小标题。正式正文与修改说明分开交付。”写英文时改为英文及对应章节。
+**③ 指定改稿要求。** 可随稿这样说明。“先完整读取 k_writingskill/SKILL.md，按中文结果模式润色下面的正文。保留事实、数值、引用和原稿的论证展开程度，不缩写。把围绕同一问题的短段合并，删去不必要的小标题。正式正文与修改说明分开交付。”写英文时改为英文及对应章节。
 
-**③ Specify the revision task.** For example: “First read kai-writing/SKILL.md in full, then revise the following text in Chinese Results mode. Preserve the facts, numbers, citations, and development of the original argument without shortening it. Merge short paragraphs that address the same question, remove unnecessary subheadings, and deliver manuscript text separately from revision notes.” For an English paper, specify English and the relevant section instead.
+**③ Specify the revision task.** For example: “First read k_writingskill/SKILL.md in full, then revise the following text in Chinese Results mode. Preserve the facts, numbers, citations, and development of the original argument without shortening it. Merge short paragraphs that address the same question, remove unnecessary subheadings, and deliver manuscript text separately from revision notes.” For an English paper, specify English and the relevant section instead.
 
 **④ 对照检查。** 先核对稿件中的数字、引用和判断，再检查段落、小标题与冗余表达，最后查看Word或PDF的实际页面。需要机械核验时按[工具说明](docs/TOOLS.md)使用附带脚本，保留实际输出供复核。
 

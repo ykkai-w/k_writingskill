@@ -1,9 +1,9 @@
 ---
-name: kai-writing
+name: k-writingskill
 description: Draft or revise introductions, results, and discussions for Chinese or English academic papers in quantitative finance, statistics, and machine learning using supplied research material. Select rules by target language and section, preserving the study's facts and evidence.
 ---
 
-# kai-writing · Academic writing in Chinese and English
+# k_writingskill · Academic writing in Chinese and English
 
 ## Usage and mode selection
 
@@ -144,7 +144,7 @@ Place the manuscript alone in one code block without a language tag. Include onl
 
 The deviation log must use the exact field names and scalar types required by `check_revision_table.py`. `para` is the integer corresponding to [Pxxx]; `status` must be the literal Chinese value “改” or “无.” For a change, `before`, `after`, and `pattern` must each be a single string, not Chinese field names, arrays, or additional fields. With no change, write only `{"para":1,"status":"无"}`. With a change, use `{"para":1,"status":"改","before":"Original draft text of at least ten characters","after":"Revised text included verbatim in the final draft","pattern":"P-003"}`. If a paragraph has several changes, use a pair of contiguous original and revised passages covering the recorded changes, quoting the entire paragraph if needed. `pattern` still contains one existing ID actually verified by that row, not an array of multiple IDs. Do not record unapplied suggestions as completed changes.
 
-The local operator runs the script checks. First extract the plain manuscript from its code block; do not submit the entire response with fences included. Run `check_kaiwriting.py` on the extracted text, then use `check_revision_table.py` to verify the deviation log, numbered final draft, and pattern registry. A nonzero exit code from either requires revision. Without actual script results, the model may mark the result only as “待本地核验” (pending local verification), never passed. After the checks pass, the release version may remove only the [Pxxx] labels; the rest of the manuscript must remain unchanged.
+The local operator runs the script checks. First extract the plain manuscript from its code block; do not submit the entire response with fences included. Run `check_k_writingskill.py` on the extracted text, then use `check_revision_table.py` to verify the deviation log, numbered final draft, and pattern registry. A nonzero exit code from either requires revision. Without actual script results, the model may mark the result only as “待本地核验” (pending local verification), never passed. After the checks pass, the release version may remove only the [Pxxx] labels; the rest of the manuscript must remain unchanged.
 
 ## Section modules: execute only the selected mode
 
@@ -330,4 +330,4 @@ P-016 Replace method names used as substitutes for explanation with key operatio
 
 ## Local external verification
 
-The checks are in the accompanying [tools/](tools/) directory. The operator runs [check_kaiwriting.py](tools/check_kaiwriting.py) on extracted plain manuscript text, then uses [check_revision_table.py](tools/check_revision_table.py) to verify the deviation log, numbered final draft, and pattern definitions in this file. Without tools or actual results, mark only “待本地核验” (pending local verification), not passed. [number_paragraphs.py](tools/number_paragraphs.py), [aggregate_diffs.py](tools/aggregate_diffs.py), and [check_budget.py](tools/check_budget.py) support paragraph numbering, training frequencies, and the standing-instruction budget respectively; running all of them is not required for every writing task. The formal judge procedure is outside ordinary writing and may be enabled only by an approved protocol.
+The checks are in the accompanying [tools/](tools/) directory. The operator runs [check_k_writingskill.py](tools/check_k_writingskill.py) on extracted plain manuscript text, then uses [check_revision_table.py](tools/check_revision_table.py) to verify the deviation log, numbered final draft, and pattern definitions in this file. Without tools or actual results, mark only “待本地核验” (pending local verification), not passed. [number_paragraphs.py](tools/number_paragraphs.py), [aggregate_diffs.py](tools/aggregate_diffs.py), and [check_budget.py](tools/check_budget.py) support paragraph numbering, training frequencies, and the standing-instruction budget respectively; running all of them is not required for every writing task. The formal judge procedure is outside ordinary writing and may be enabled only by an approved protocol.
