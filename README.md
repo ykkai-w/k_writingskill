@@ -1,12 +1,12 @@
 # k_writingskill
 
-面向量化金融、统计与机器学习等领域的中英文学术写作。
+k_writingskill 是一个中英文学术写作 skill。它可以根据已有材料起草论文的引言、结果和讨论，也可以修改初稿，调整段落顺序和措辞。文中的事实、数据和引用以你提供的材料为准。
 
-Academic writing in Chinese and English for quantitative finance, statistics, machine learning, and related fields.
+k_writingskill is a skill for academic writing in Chinese and English. It can draft introductions, results, and discussions from your materials or revise an existing draft for structure and wording. Facts, numbers, and citations come from the materials you provide.
 
-k_writingskill 是供 Codex、Claude Code 等 AI 大模型使用的中英文学术写作 skill。它通过顶刊论文的正文复现与逐段对照开展训练，形成可直接加载的写作规则与对照示例，用于整理研究材料、撰写论文段落和润色初稿。重点处理论证顺序、措辞和段落组织，事实、数值和引用以实际提供的研究材料为准。中英文共用一个文件，可以直接查看[使用方法](#使用方法)、[中英文改稿对照示例](#中英文改稿对照)和[参考文献](#参考文献)。
+[使用方法](#使用方法) · [中英文改稿对照示例](#中英文改稿对照) · [参考文献](#参考文献)
 
-k_writingskill is an academic writing skill for models used through Codex, Claude Code, and similar tools. It supports Chinese and English. Its training process reproduces prose from leading journal papers and compares it with the originals paragraph by paragraph, producing writing rules and paired examples that can be loaded directly. Use it to organize research materials, draft paper sections, and revise drafts. It focuses on the order of an argument, wording, and paragraph structure; facts, numbers, and citations must come from the research materials actually supplied. Both writing languages are covered in one file. See [How to use](#how-to-use), [Chinese and English revision examples](#chinese-and-english-revision-examples), and [References](#references).
+[How to use](#how-to-use) · [Chinese and English revision examples](#chinese-and-english-revision-examples) · [References](#references)
 
 For the full instructions in English, read [SKILL.en.md](SKILL.en.md). It covers the same Chinese and English writing modes as [SKILL.md](SKILL.md).
 
@@ -672,10 +672,6 @@ The corpus contains 195 journal articles, one advance-online journal article, tw
 
 The discussions in [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) also informed the treatment of defensive AI writing. The bibliography is available as a [CSV file](data/papers.csv).
 
-## 作者
+## 作者 / Author
 
-## Author
-
-[Kai](https://github.com/ykkai-w)，CAU，金融学与数据科学在读。联系邮箱 [ykai.w@outlook.com](mailto:ykai.w@outlook.com)，其他项目见 [GitHub](https://github.com/ykkai-w) 和 [DMR-ML](https://dmrml.cn)。
-
-[Kai](https://github.com/ykkai-w), studying Finance and Data Science at CAU. Contact: [ykai.w@outlook.com](mailto:ykai.w@outlook.com). Other projects: [GitHub](https://github.com/ykkai-w) and [DMR-ML](https://dmrml.cn).
+Kai · [ykai.w@outlook.com](mailto:ykai.w@outlook.com) · [GitHub](https://github.com/ykkai-w) · [DMR-ML](https://dmrml.cn)

@@ -1,6 +1,6 @@
 ---
 name: k-writingskill
-description: Draft or revise introductions, results, and discussions for Chinese or English academic papers in quantitative finance, statistics, and machine learning using supplied research material. Select rules by target language and section, preserving the study's facts and evidence.
+description: Draft or revise introductions, results, and discussions for Chinese or English academic papers using the supplied research material. Select rules by target language and section, preserving the study's facts and evidence.
 ---
 
 # k_writingskill · Academic writing in Chinese and English
